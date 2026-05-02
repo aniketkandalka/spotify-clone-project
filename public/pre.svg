@@ -1,0 +1,14 @@
+<svg id='Controls_Previous_24' width='24' height='24' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink'><rect width='24' height='24' stroke='none' fill='#000000' opacity='0'/>
+
+
+<g transform="matrix(0.83 0 0 0.83 12 12)" >
+<g style="" >
+<g transform="matrix(1 0 0 1 4.41 0)" >
+<path style="stroke: rgb(0,0,0); stroke-width: 1.5; stroke-dasharray: none; stroke-linecap: round; stroke-dashoffset: 0; stroke-linejoin: round; stroke-miterlimit: 4; fill: none; fill-rule: nonzero; opacity: 1;" transform=" translate(-16.41, -12)" d="M 23.25 3.629 L 23.25 20.371 C 23.25001472449018 20.649549315318172 23.095653311611606 20.905162155262722 22.849123546027926 21.034826321331415 C 22.60259378044425 21.164490487400105 22.304509911652676 21.14684461262334 22.075 20.988999999999997 L 9.9 12.618 C 9.696085787412626 12.478369939342423 9.574174904737982 12.247138746323534 9.574174904737982 12 C 9.574174904737982 11.752861253676466 9.696085787412626 11.521630060657577 9.9 11.382 L 22.075 3.011 C 22.304509911652676 2.853155387376656 22.60259378044425 2.8355095125998906 22.849123546027926 2.965173678668583 C 23.095653311611606 3.0948378447372757 23.25001472449018 3.3504506846818267 23.25 3.6289999999999996 Z" stroke-linecap="round" />
+</g>
+<g transform="matrix(1 0 0 1 -9 0)" >
+<rect style="stroke: rgb(0,0,0); stroke-width: 1.5; stroke-dasharray: none; stroke-linecap: round; stroke-dashoffset: 0; stroke-linejoin: round; stroke-miterlimit: 4; fill: none; fill-rule: nonzero; opacity: 1;" x="-2.25" y="-9.75" rx="1.5" ry="1.5" width="4.5" height="19.5" />
+</g>
+</g>
+</g>
+</svg>
